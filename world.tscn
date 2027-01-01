@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cgjnkgmmsrec1"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_80nbo"]
+size = Vector2(100, 100)
+
+[node name="World" type="Node3D" unique_id=2021414719]
+
+[node name="Terrain" type="MeshInstance3D" parent="." unique_id=1622006797]
+transform = Transform3D(0.9994967, 0.000562827, 0.03172035, -0.00056873524, 0.9999998, 0.000177386, -0.031720236, -0.00019532362, 0.9994968, 0.490036, 4.8997087, -7.1379433)
+mesh = SubResource("PlaneMesh_80nbo")
